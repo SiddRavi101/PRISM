@@ -1,0 +1,54 @@
+{
+  "systems": [
+    {
+      "id": "SYS-001",
+      "name": "Agency HR Portal",
+      "description": "Human resources management system processing employee PII and payroll data",
+      "impact_level": "moderate",
+      "data_classifications": ["PII", "FOUO"],
+      "owner": "HR Division",
+      "environment": "on-premise",
+      "interconnections": ["SYS-002", "SYS-003"]
+    },
+    {
+      "id": "SYS-002",
+      "name": "Financial Management System",
+      "description": "Core financial management and accounting system",
+      "impact_level": "high",
+      "data_classifications": ["CUI", "FOUO"],
+      "owner": "CFO Office",
+      "environment": "cloud",
+      "interconnections": ["SYS-001"]
+    },
+    {
+      "id": "SYS-003",
+      "name": "Public-Facing Website",
+      "description": "Agency public website and citizen services portal",
+      "impact_level": "low",
+      "data_classifications": ["PUBLIC"],
+      "owner": "Communications Office",
+      "environment": "cloud",
+      "interconnections": []
+    },
+    {
+      "id": "SYS-004",
+      "name": "Classified Research Network",
+      "description": "Isolated network for sensitive research projects",
+      "impact_level": "high",
+      "data_classifications": ["CUI", "CONTROLLED_UNCLASSIFIED"],
+      "owner": "Research Division",
+      "environment": "on-premise",
+      "interconnections": []
+    },
+    {
+      "id": "SYS-005",
+      "name": "Email and Collaboration Platform",
+      "description": "Agency-wide email, calendar, and document collaboration",
+      "impact_level": "moderate",
+      "data_classifications": ["FOUO", "PII"],
+      "owner": "IT Operations",
+      "environment": "cloud",
+      "interconnections": ["SYS-001", "SYS-002", "SYS-004"]
+    }
+  ]
+}
